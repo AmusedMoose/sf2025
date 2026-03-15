@@ -1,0 +1,14 @@
+/⬇️ this must be first
+E0,0,0
+P3
+B
+M0,0,1
+M1,0,1
+M1,1,1
+M0,1,1
+M0,0,1
+/test
+P3
+M0,0,3
+/last line of code uh oh!!!
+P1
